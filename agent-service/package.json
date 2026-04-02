@@ -1,0 +1,24 @@
+{
+  "name": "agent-service",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "tsx --env-file=.env commands/menu.ts",
+    "generate": "tsx --env-file=.env commands/generate.ts",
+    "get-analytics": "tsx --env-file=.env commands/get.ts",
+    "revoke": "tsx --env-file=.env commands/revoke.ts",
+    "demo": "tsx --env-file=.env commands/demo.ts",
+    "delete": "tsx --env-file=.env commands/delete.ts"
+  },
+  "packageManager": "pnpm@10.28.2",
+  "dependencies": {
+    "@clerk/backend": "^3.2.3",
+    "@inquirer/prompts": "^8.3.2"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.2"
+  }
+}
