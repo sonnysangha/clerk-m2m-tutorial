@@ -1,15 +1,16 @@
 # Clerk M2M Tokens Demo
 
-Two services. One repo. Machine-to-machine authentication with Clerk.
+Two services. One repo. Machine-to-machine authentication with [Clerk](https://go.clerk.com/sonny).
 
 - **dashboard-app** — Next.js app with a protected API route (the receiving machine)
 - **agent-service** — Node.js CLI that calls the API (the calling machine)
 
 ---
 
-## 1. Create Machines in Clerk Dashboard
+## 1. Sign Up & Create Machines
 
-1. Go to [M2M Authentication](https://dashboard.clerk.com/~/machines/configure) in your Clerk dashboard
+1. Sign up for [Clerk](https://go.clerk.com/sonny) and create a project
+2. Go to [M2M Authentication](https://dashboard.clerk.com/~/machines/configure) in your Clerk dashboard
 2. Create a machine called **"dashboard-api"**
 3. Create a machine called **"analytics-agent"**
 4. On **analytics-agent**, go to **Scopes** and select **dashboard-api**
@@ -142,5 +143,6 @@ const verified = await client.m2m.verify({ token });
 
 ## Resources
 
+- [Sign up for Clerk](https://go.clerk.com/sonny)
 - [Clerk M2M Docs](https://clerk.com/docs/guides/development/machine-auth/m2m-tokens)
 - [Machine Auth Overview](https://clerk.com/docs/guides/development/machine-auth)
