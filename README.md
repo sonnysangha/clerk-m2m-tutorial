@@ -10,10 +10,10 @@ Two services. One repo. Machine-to-machine authentication with [Clerk](https://g
 ## 1. Sign Up & Create Machines
 
 1. Sign up for [Clerk](https://go.clerk.com/sonny) and create a project
-2. Go to [M2M Authentication](https://dashboard.clerk.com/~/machines/configure) in your Clerk dashboard
-2. Create a machine called **"dashboard-api"**
-3. Create a machine called **"analytics-agent"**
-4. On **analytics-agent**, go to **Scopes** and select **dashboard-api**
+2. Go to M2M Authentication in your Clerk dashboard
+3. Create a machine called **"dashboard-api"**
+4. Create a machine called **"analytics-agent"**
+5. On **analytics-agent**, go to **Scopes** and select **dashboard-api**
 
 > Scopes are machine IDs. They control which machines can talk to which.
 
